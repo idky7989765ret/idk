@@ -19,7 +19,7 @@ index.html
 <body>
 
 <h1 id="title">Totally Safe Page 👍</h1>
-<button id="btn">Don't Click Me</button>
+<button id="btn">Click Me</button>
 
 <script>
 let clicks = 0;
@@ -28,22 +28,24 @@ document.getElementById("btn").onclick = function() {
     clicks++;
 
     if (clicks === 1) {
-        document.getElementById("title").innerText = "I said don't click it...";
+        document.getElementById("title").innerText = "Keep going"...";
     }
     else if (clicks === 2) {
-        document.getElementById("title").innerText = "Okay seriously stop.";
+        document.getElementById("title").innerText = "Okay seriously faster!";
     }
     else if (clicks === 3) {
-        document.getElementById("title").innerText = "Alright, you asked for it 😈";
+        document.getElementById("title").innerText = "IM ALMOST THERE";
     }
     else if (clicks === 4) {
         // Opens a few harmless tabs
         const links = [
             "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-            "https://www.wikipedia.org",
-            "https://www.google.com",
-            "https://www.bing.com",
-            "https://example.com",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
             "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
         ];
 
