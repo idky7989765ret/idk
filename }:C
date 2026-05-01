@@ -1,0 +1,63 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Totally Normal Page</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+        button {
+            padding: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1 id="title">Totally Safe Page 👍</h1>
+<button id="btn">Don't Click Me</button>
+
+<script>
+let clicks = 0;
+
+document.getElementById("btn").onclick = function() {
+    clicks++;
+
+    if (clicks === 1) {
+        document.getElementById("title").innerText = "I said don't click it...";
+    }
+    else if (clicks === 2) {
+        document.getElementById("title").innerText = "Okay seriously stop.";
+    }
+    else if (clicks === 3) {
+        document.getElementById("title").innerText = "Alright, you asked for it 😈";
+    }
+    else if (clicks === 4) {
+        // Opens a few harmless tabs
+        const links = [
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "https://www.wikipedia.org",
+            "https://www.google.com",
+            "https://www.bing.com",
+            "https://example.com",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+        ];
+
+        links.forEach(link => window.open(link, "_blank"));
+    }
+    else {
+        document.body.style.backgroundColor = 
+            "#" + Math.floor(Math.random()*16777215).toString(16);
+
+        document.getElementById("title").innerText = 
+            "CHAOS LEVEL: " + clicks;
+    }
+};
+</script>
+
+</body>
+</html>  
